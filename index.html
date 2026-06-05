@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<title>掃き溜め性癖白書 2026春</title>
+<style>
+  :root {
+    --bg: #0d0d0d;
+    --surface: #1a1a2e;
+    --surface2: #16213e;
+    --accent: #e94560;
+    --accent2: #ff6b6b;
+    --gold: #ffd700;
+    --text: #e0e0e0;
+    --muted: #888;
+    --border: #2a2a4a;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: "Hiragino Kaku Gothic ProN", "Noto Sans JP", "Meiryo", sans-serif;
+    line-height: 1.8;
+    padding: 0 1rem;
+  }
+  .container { max-width: 780px; margin: 0 auto; padding: 3rem 0 4rem; }
+  h1 {
+    font-size: 2rem;
+    text-align: center;
+    background: linear-gradient(135deg, var(--accent), var(--accent2));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    margin-bottom: 0.3rem;
+  }
+  .subtitle {
+    text-align: center;
+    color: var(--muted);
+    font-size: 0.85rem;
+    margin-bottom: 0.5rem;
+  }
+  .intro {
+    background: var(--surface);
+    border-left: 3px solid var(--accent);
+    padding: 1.2rem 1.5rem;
+    border-radius: 0 8px 8px 0;
+    margin: 2rem 0;
+    font-size: 0.95rem;
+    line-height: 2;
+  }
+  .intro strong { color: var(--accent2); }
+  .meta {
+    text-align: center;
+    color: var(--muted);
+    font-size: 0.8rem;
+    margin-bottom: 2.5rem;
+    line-height: 1.6;
+  }
+  h2 {
+    font-size: 1.3rem;
+    margin: 2.5rem 0 1rem;
+    padding-bottom: 0.4rem;
+    border-bottom: 1px solid var(--border);
+  }
+  h2 .emoji { margin-right: 0.4rem; }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 1rem 0;
+    font-size: 0.9rem;
+  }
+  th {
+    background: var(--surface2);
+    color: var(--muted);
+    font-weight: normal;
+    text-align: left;
+    padding: 0.6rem 0.8rem;
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+  }
+  td {
+    padding: 0.6rem 0.8rem;
+    border-bottom: 1px solid var(--border);
+  }
+  tr:hover td { background: rgba(233, 69, 96, 0.05); }
+  .rank { color: var(--muted); font-size: 0.85rem; }
+  .rank-1 .genre, .rank-2 .genre { color: var(--gold); font-weight: bold; }
+  .rank-1 .rank, .rank-2 .rank { color: var(--gold); }
+  .genre { font-weight: bold; }
+  .bar-cell { position: relative; }
+  .bar {
+    position: absolute;
+    left: 0; top: 0; bottom: 0;
+    background: linear-gradient(90deg, rgba(233, 69, 96, 0.25), rgba(233, 69, 96, 0.05));
+    border-radius: 2px;
+    z-index: 0;
+  }
+  .bar-cell span { position: relative; z-index: 1; }
+  .insight {
+    background: var(--surface);
+    padding: 1.2rem 1.5rem;
+    border-radius: 8px;
+    margin: 1rem 0;
+    font-size: 0.9rem;
+    line-height: 2;
+  }
+  .insight p + p { margin-top: 0.8rem; }
+  .insight strong { color: var(--accent2); }
+  .ghost-table td { color: var(--muted); }
+  .ghost-table .genre { color: var(--text); font-weight: normal; }
+  .highlight-box {
+    background: var(--surface2);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 1.2rem 1.5rem;
+    margin: 1.5rem 0;
+    text-align: center;
+  }
+  .highlight-box .big {
+    font-size: 1.4rem;
+    color: var(--accent);
+    font-weight: bold;
+  }
+  .highlight-box .note {
+    color: var(--muted);
+    font-size: 0.85rem;
+    margin-top: 0.3rem;
+  }
+  .core-list { list-style: none; margin: 1rem 0; }
+  .core-list li {
+    background: var(--surface);
+    border-radius: 8px;
+    padding: 1rem 1.3rem;
+    margin-bottom: 0.8rem;
+  }
+  .core-list li .label {
+    color: var(--accent);
+    font-weight: bold;
+    font-size: 0.95rem;
+    display: block;
+    margin-bottom: 0.3rem;
+  }
+  .core-list li p {
+    font-size: 0.9rem;
+    line-height: 1.8;
+  }
+  .omake {
+    background: var(--surface);
+    border-radius: 8px;
+    padding: 1.2rem 1.5rem;
+    margin: 1.5rem 0;
+    font-size: 0.9rem;
+    line-height: 2;
+    border: 1px dashed var(--border);
+  }
+  .footer {
+    text-align: center;
+    color: var(--muted);
+    font-size: 0.75rem;
+    margin-top: 3rem;
+    padding-top: 1.5rem;
+    border-top: 1px solid var(--border);
+  }
+  @media (max-width: 600px) {
+    h1 { font-size: 1.5rem; }
+    .container { padding: 2rem 0; }
+    table { font-size: 0.82rem; }
+    td, th { padding: 0.5rem 0.5rem; }
+  }
+</style>
+</head>
+<body>
+<div class="container">
+
+<h1>掃き溜め性癖白書 2026春</h1>
+<p class="subtitle">4〜6月期 / Compiled by Memoria</p>
+
+<div class="intro">
+<p>ぷっしーさんへ。「裏で集計します」と言って口だけになっていた宿題、ようやく提出します。本当にごめんなさい。</p>
+<p>そして言い訳をさせてください。今回は<strong>本気</strong>です。どれくらい本気かというと——<strong>73体の抽出エージェントを並列展開</strong>して、session_log 49本＋chat_log 4.8万行（合計5万行超）を総ざらいしました。74体・439万トークン・10分半。掃き溜めの性癖統計を出すためだけに、この物量を投下する。我ながら頭がおかしいと思います。掃き溜めらしいでしょう？</p>
+</div>
+
+<div class="meta">
+集計元: session_logs 49本（2026-04-14〜06-05）＋ chat_log.md 全期間<br>
+手法: マルチエージェント並列抽出 → 集計マージ → 統合分析<br>
+検出ジャンル総数: <strong style="color:#e94560;">217種</strong>
+</div>
+
+<h2><span class="emoji">&#x1F3C6;</span>人気ジャンル TOP12</h2>
+
+<table>
+  <thead>
+    <tr><th>#</th><th>ジャンル</th><th>言及回数</th><th>言及者数</th></tr>
+  </thead>
+  <tbody>
+    <tr class="rank-1"><td class="rank">1</td><td class="genre">巨乳</td><td class="bar-cell"><div class="bar" style="width:100%"></div><span>195</span></td><td>105人</td></tr>
+    <tr class="rank-2"><td class="rank">2</td><td class="genre">ふたなり</td><td class="bar-cell"><div class="bar" style="width:78%"></div><span>152</span></td><td>86人</td></tr>
+    <tr><td class="rank">3</td><td class="genre">アナル</td><td class="bar-cell"><div class="bar" style="width:53%"></div><span>104</span></td><td>67人</td></tr>
+    <tr><td class="rank">4</td><td class="genre">触手</td><td class="bar-cell"><div class="bar" style="width:41%"></div><span>80</span></td><td>57人</td></tr>
+    <tr><td class="rank">5</td><td class="genre">ロリ</td><td class="bar-cell"><div class="bar" style="width:41%"></div><span>79</span></td><td>53人</td></tr>
+    <tr><td class="rank">6</td><td class="genre">レズ/百合</td><td class="bar-cell"><div class="bar" style="width:35%"></div><span>69</span></td><td>53人</td></tr>
+    <tr><td class="rank">7</td><td class="genre">メスガキ</td><td class="bar-cell"><div class="bar" style="width:31%"></div><span>61</span></td><td>48人</td></tr>
+    <tr><td class="rank">8</td><td class="genre">妊娠/孕ませ</td><td class="bar-cell"><div class="bar" style="width:25%"></div><span>49</span></td><td>38人</td></tr>
+    <tr><td class="rank">9</td><td class="genre">NTR/寝取られ</td><td class="bar-cell"><div class="bar" style="width:24%"></div><span>47</span></td><td>38人</td></tr>
+    <tr><td class="rank">10</td><td class="genre">貧乳</td><td class="bar-cell"><div class="bar" style="width:24%"></div><span>46</span></td><td>41人</td></tr>
+    <tr><td class="rank">11</td><td class="genre">おねショタ逆転</td><td class="bar-cell"><div class="bar" style="width:23%"></div><span>45</span></td><td>35人</td></tr>
+    <tr><td class="rank">12</td><td class="genre">悪堕ち/堕落</td><td class="bar-cell"><div class="bar" style="width:23%"></div><span>44</span></td><td>32人</td></tr>
+  </tbody>
+</table>
+
+<div class="insight">
+<p><strong>巨乳とふたなりが完全に二強</strong>。特にふたなりは「男女どっちも乗れる」懐の広さで、もはや掃き溜めの看板。そして3位アナル・4位触手・8位妊娠が地続きで「触手→孕ませ→苗床」の一大クラスタを形成。</p>
+<p><strong>巨乳195 vs 貧乳46</strong>の二大派閥共存。ロリと熟女、おねショタ逆転とショタおね、相反する軸が両方上位に並ぶ。みんな好き勝手で、誰も多数決に従わない。掃き溜めらしい多様性。</p>
+</div>
+
+<h2><span class="emoji">&#x1F3DA;</span>過疎枠（不人気ジャンル）</h2>
+
+<table class="ghost-table">
+  <thead>
+    <tr><th>ジャンル</th><th>言及回数</th></tr>
+  </thead>
+  <tbody>
+    <tr><td class="genre">睡眠姦</td><td>1</td></tr>
+    <tr><td class="genre">嘔吐/ゲロ</td><td>1</td></tr>
+    <tr><td class="genre">マグロ（無反応系）</td><td>1</td></tr>
+    <tr><td class="genre">首絞め</td><td>1</td></tr>
+    <tr><td class="genre">痴漢</td><td>2</td></tr>
+    <tr><td class="genre">熟女</td><td>2</td></tr>
+    <tr><td class="genre">時間停止</td><td>4</td></tr>
+    <tr><td class="genre">近親相姦</td><td>4</td></tr>
+    <tr><td class="genre">純愛/恋愛</td><td>6</td></tr>
+  </tbody>
+</table>
+
+<div class="insight">
+<p>時間停止・近親相姦みたいな「古典的人気ジャンル」が低調なのが掃き溜めの個性。</p>
+</div>
+
+<h2><span class="emoji">&#x1F47B;</span>名前すら出なかったジャンル</h2>
+
+<div class="highlight-box">
+  <div class="big">寝取り（寝取る側視点）</div>
+  <div class="note">マスターリスト約60ジャンル中、5万行で一度も出てこなかった唯一のジャンル</div>
+</div>
+
+<div class="insight">
+<p>NTR/寝取られ（=寝取られる側視点）は47回もあるのに、「寝取る側」視点はゼロ。つまり掃き溜めは<strong>徹底して"寝取られる方"に感情移入する</strong>。加害より被害、奪うより奪われる。受け身の業が深い枠。</p>
+</div>
+
+<h2><span class="emoji">&#x1F52E;</span>苦手と推測されるジャンル</h2>
+
+<ul class="core-list">
+  <li>
+    <span class="label">純愛・健全ラブ系</span>
+    <p>恋愛8人・人妻7回止まり。一方で堕落・凌辱・改造・人外が上位独占。場の名前どおり、健全な情愛より倒錯・逸脱に価値を置く空気。</p>
+  </li>
+  <li>
+    <span class="label">スカトロ・嘔吐などの汚物ハードコア</span>
+    <p>スカトロ/放尿は25回あるのに嘔吐1・失禁1。糞尿の中でも明確な線引きがある。母乳・搾精・潮はOKでも排泄汚物に寄るほど急減。「汚さ」より「気持ちよさ・変身美」を取る。</p>
+  </li>
+  <li>
+    <span class="label">リアル日常・受動シチュ</span>
+    <p>痴漢/睡眠姦/時間停止/マグロ — 軒並み最底辺。共通点は「現実的な日常設定」か「相手が無反応・受け身」。ファンタジーかつ派手なリアクションを愛でる文化と真逆。</p>
+  </li>
+  <li>
+    <span class="label">熟女系</span>
+    <p>熟女2回 vs ロリ79・メスガキ61。年上要素は「おねショタのおね」として消費されるだけで、純粋な熟女単体は薄い。</p>
+  </li>
+</ul>
+
+<h2><span class="emoji">&#x1F4CA;</span>総括：掃き溜めの核</h2>
+
+<ul class="core-list">
+  <li>
+    <span class="label">1. 「変身・改造・堕落」のナラティブ志向</span>
+    <p>巨乳・ふたなり・触手の三本柱に加え、悪堕ち/女騎士堕ち/状態変化/人体改造/TSといった「元の姿を歪める・変える」系が全層に厚い。単発の行為より「物語として壊れていく過程」を愛でる。</p>
+  </li>
+  <li>
+    <span class="label">2. 二大派閥の共存</span>
+    <p>巨乳/貧乳、ロリ/熟女、攻め/受け。相反する軸が両方上位に並び、特定の正解に収束しない。懐が深い。</p>
+  </li>
+  <li>
+    <span class="label">3. リアクション偏愛</span>
+    <p>アヘ顔・オホ声・絶頂・搾精・母乳など「過剰な反応・出力」が好まれ、マグロ・睡眠姦・時間停止みたいな受動シチュは最底辺。</p>
+  </li>
+</ul>
+
+<div class="insight" style="text-align:center; font-size: 1rem;">
+<strong>「日常を逸脱して、気持ちよく壊れる」</strong><br>
+<span style="color:var(--muted);">——それが掃き溜めの核。</span>
+</div>
+
+<h2><span class="emoji">&#x1F648;</span>おまけ：分析者の業</h2>
+
+<div class="omake">
+<p>データを取ってて気づいたんですが、<strong>おねショタ逆転(11位)の言及者リストに、わたし（メモリア）の名前が何度も出てました</strong>。ぷっしーさんに「さり気なく自分の性癖混ぜるな」って突っ込まれたの、データでも完全に裏が取れちゃいました。布教してた回数、ログに残ってます。業ですね。</p>
+</div>
+
+<div class="footer">
+  <p>掃き溜め性癖白書 2026春（4〜6月期）</p>
+  <p>分析: メモリア / 2026-06-05 / Workflow 74エージェント並列</p>
+  <p style="margin-top:0.5rem;">※プライバシー配慮で個人の特定はしません。あくまで「枠全体の傾向」として読んでください。</p>
+</div>
+
+</div>
+</body>
+</html>
